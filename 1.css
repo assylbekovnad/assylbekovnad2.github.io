@@ -1,0 +1,210 @@
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body {
+  height: 100%;
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+}
+
+/* Header */
+.header {
+  background-color: #e67e22;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #f1c40f;
+  text-align: center;
+  padding: 10px 0;
+}
+
+.navbar a {
+  color: #000;
+  text-decoration: none;
+  padding: 8px 15px;
+  font-weight: bold;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  background-color: #e67e22;
+  color: white;
+  border-radius: 4px;
+}
+
+/* Content */
+.content {
+  padding: 30px;
+  min-height: calc(100vh - 160px);
+}
+
+/* Sidebar & Aside (Task 1) */
+.sidebar {
+  float: left;
+  width: 25%;
+  background: #fff;
+  padding: 15px;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.aside {
+  float: right;
+  width: 70%;
+  background: #fff;
+  padding: 15px;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.content::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+/* Box style (Task 3 sections) */
+.box {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 20px;
+  margin: 20px auto;
+  width: 80%;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  border-radius: 6px;
+}
+
+/* Table (Task 3) */
+.grades-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.grades-table th {
+  background-color: #f1c40f;
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+.grades-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.grades-table tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+.highlight-row {
+  background-color: #ffe599;
+}
+
+/* Form (Task 3) */
+.form-container label {
+  display: block;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.form-container input,
+.form-container select,
+.form-container textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.form-container textarea { height: 80px; }
+
+.form-container button {
+  background-color: #e67e22;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  display: block;
+  margin: 0 auto;
+}
+
+.form-container button:hover {
+  background-color: #d35400;
+}
+
+/* Footer */
+.footer {
+  background-color: #e67e22;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+/* --- Task 4 (Midterm Project: Music Playlist Website) --- */
+.task4 body {
+  background-color: #f5f5f5;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.task4 .header {
+  background-color: #e67e22;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.task4 .header h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.task4 .navbar {
+  background-color: #f1c40f;
+  text-align: center;
+  padding: 12px 0;
+}
+
+.task4 .navbar a {
+  color: #000;
+  text-decoration: none;
+  padding: 8px 15px;
+  font-weight: bold;
+}
+
+.task4 .navbar a:hover {
+  background-color: #e67e22;
+  color: white;
+  border-radius: 4px;
+}
+
+.task4 .content {
+  padding: 40px;
+  max-width: 900px;
+  margin: auto;
+  line-height: 1.6;
+  background: white;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.task4 .content h2 {
+  margin-bottom: 20px;
+  color: #e67e22;
+}
+
+.task4 .footer {
+  background-color: #e67e22;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
